@@ -1,0 +1,11 @@
+Asset_ID,Asset_Type,Business_Owner,Business_Criticality,Hosting_Model
+A-001,Server,IT Ops,High,On-Prem
+A-002,Application,Finance,Critical,Cloud
+A-003,Database,HR,High,Hybrid
+A-004,Network,Engineering,Medium,Cloud
+A-005,Endpoint,Security,High,On-Prem
+A-006,Server,IT Ops,Low,On-Prem
+A-007,Application,Finance,Medium,Cloud
+A-008,Database,HR,High,Hybrid
+A-009,Network,Engineering,Critical,Cloud
+A-010,Endpoint,Security,High,On-Prem
