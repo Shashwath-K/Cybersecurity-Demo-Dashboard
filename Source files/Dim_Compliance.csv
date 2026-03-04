@@ -1,0 +1,11 @@
+Control_ID,Framework,Control_Description,Implementation_Status,Risk_Level
+C-001,ISO 27001,Access Control,Implemented,Low
+C-002,ISO 27001,Incident Response,Partially Implemented,Medium
+C-003,ISO 27001,Asset Management,Implemented,Low
+C-004,ISO 27001,Risk Assessment,Not Implemented,High
+C-005,ISO 27001,Logging and Monitoring,Partially Implemented,Medium
+C-006,NIST CSF,Identity Management,Implemented,Low
+C-007,NIST CSF,Data Protection,Partially Implemented,Medium
+C-008,NIST CSF,Change Management,Not Implemented,High
+C-009,NIST CSF,Supplier Security,Partially Implemented,Medium
+C-010,NIST CSF,Physical Security,Implemented,Low
